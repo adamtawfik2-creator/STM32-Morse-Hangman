@@ -1,0 +1,3 @@
+[submodule "libopencm3"]
+	path = libopencm3
+	url = https://gricad-gitlab.univ-grenoble-alpes.fr/polytech/info/info3/se-tp/libopencm3.git
